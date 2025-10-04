@@ -1,0 +1,53 @@
+stress_level,recommended_action,description,duration_hours,priority,notes
+High,Deep Breathing,"10 min breathing exercise",0.17,High,Morning
+High,Meditation,"15 min guided meditation",0.25,High,Morning
+High,Focused Study,"Study difficult or weak topics",2,High,Afternoon
+High,Talk to Mentor,"Discuss stress & challenges",0.5,High,Afternoon
+High,Light Exercise,"20 min walk or stretching",0.33,Medium,Evening
+High,Hydration,"Drink at least 2 liters of water",0,High,Anytime
+High,Healthy Snack,"Eat a balanced snack to boost energy",0.25,Medium,Midday
+High,Sleep Hygiene,"Ensure 7-8 hours sleep",0,High,Night
+High,Time Management Plan,"Create schedule for the week",0.5,High,Morning
+High,Stress Journal,"Write down stressors & coping strategies",0.25,Medium,Night
+High,Social Support,"Talk to family/friends about feelings",0.5,Medium,Evening
+High,Focus Techniques,"Practice Pomodoro method for study",1.5,High,Afternoon
+High,Reduce Screen Time,"Avoid social media for 2 hours",0,Medium,Evening
+Moderate,Short Break,"Take a 15-min walk",0.25,Medium,Anytime
+Moderate,Review Notes,"Revise previous day's material",1,Medium,Morning
+Moderate,Hobby Time,"Spend time on a hobby or creative activity",1,Low,Evening
+Moderate,Group Study,"Study with peers",1.5,Medium,Afternoon
+Moderate,Light Exercise,"10 min stretching or yoga",0.17,Low,Morning
+Moderate,Healthy Meal,"Eat a balanced meal",0.5,Medium,Midday
+Moderate,Mindfulness Exercise,"5 min breathing or meditation",0.08,Medium,Morning
+Moderate,Plan Next Day,"Write tasks for tomorrow",0.25,Medium,Night
+Moderate,Hydration,"Drink water regularly",0,Medium,Anytime
+Moderate,Social Interaction,"Talk to friends or classmates",0.5,Low,Evening
+Low,Leisure Activity,"Engage in hobbies or interests",1,Low,Evening
+Low,Light Exercise,"15 min walk or yoga",0.25,Low,Morning
+Low,Skill Practice,"Work on a new skill or hobby",1,Medium,Afternoon
+Low,Reflection / Journaling,"Reflect on achievements & goals",0.5,Low,Night
+Low,Volunteer Activity,"Help in community or school activity",1,Low,Afternoon
+Low,Healthy Snack,"Eat fruit or protein-rich snack",0.25,Low,Midday
+Low,Mindfulness Exercise,"5-10 min meditation",0.17,Low,Morning
+Low,Plan Next Week,"Set goals for next week",0.5,Low,Weekend
+Low,Social Interaction,"Meet friends or family",1,Low,Evening
+Low,Read Book,"Read for personal growth or leisure",1,Low,Evening
+High,Digital Detox,"No social media or unnecessary screen time",2,High,Evening
+Moderate,Digital Detox,"Reduce phone usage to improve focus",1,Medium,Evening
+High,Music Therapy,"Listen to calming music",0.25,Medium,Anytime
+Moderate,Music Therapy,"Listen to uplifting or calming music",0.25,Medium,Anytime
+Low,Creative Writing,"Write story, poem, or journal entry",0.5,Low,Evening
+High,Outdoor Activity,"Go for a 30-min walk outside",0.5,Medium,Morning
+Moderate,Outdoor Activity,"Spend time outside, sunlight for 20 min",0.33,Low,Morning
+Low,Outdoor Activity,"Leisurely walk or nature observation",0.33,Low,Morning
+High,Power Nap,"Take a 20-min nap if fatigued",0.33,Medium,Afternoon
+Moderate,Power Nap,"Short nap if needed",0.25,Low,Afternoon
+Low,Power Nap,"Optional 15-min nap",0.25,Low,Afternoon
+High,Professional Help,"Consider talking to counselor if stress persists",0.5,High,Anytime
+Moderate,Professional Help,"Consult mentor or counselor if needed",0.25,Medium,Anytime
+High,Organize Workspace,"Clean and organize study area",0.5,Medium,Morning
+Moderate,Organize Workspace,"Arrange notes and materials",0.25,Low,Morning
+Low,Organize Workspace,"Minimal tidy-up of study area",0.17,Low,Morning
+High,Breathing Exercise Before Exam,"Practice deep breathing 5-10 min",0.17,High,Before Exam
+Moderate,Review Past Mistakes,"Analyze errors to improve",0.5,Medium,Afternoon
+Low,Skill Development,"Online course or personal project",1,Medium,Afternoon
